@@ -27,10 +27,11 @@
     },
   )
   set text(size: 11pt, lang: "sr", region: "RS")
+  set smartquote(quotes: (double: ("„", "”"), single: ("’", "’")))
   set par(justify: true)
   set heading(numbering: max3)
   set math.equation(numbering: "(1)")
-  set bibliography(title: [References])
+  set bibliography(title: [Литература])
 
   // rules above and below the header row, and one under the last row
   set table(
@@ -76,7 +77,7 @@
   if abstract != none {
     page[
       #v(2cm)
-      #text(size: 22pt, weight: "bold")[Abstract]
+      #text(size: 22pt, weight: "bold")[Апстракт]
       #v(0.8cm)
       #abstract
     ]

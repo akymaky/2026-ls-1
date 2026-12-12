@@ -1,15 +1,15 @@
-= Method <ch:method>
+= Методологија <ch:method>
 
-Describe what you did in enough detail that someone else could do it again @smith2023.
+Describe what you did in enough detail that someone else could do it again.
 
-== Model
+== Модел
 
 Give an equation a label to number it, then refer to it: @eq:growth models the quantity $N$ over
 time $t$.
 
 $ N(t) = N_0 e^(r t) $ <eq:growth>
 
-== Data
+== Подаци
 
 @tab:data lists the measurements.
 

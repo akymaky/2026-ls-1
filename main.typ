@@ -2,7 +2,6 @@
 
 #show: report.with(
   title: [Технологија за подршку ученицима с тешкоћама држања пажње],
-  subtitle: [A subtitle, if it needs one],
   author: "Андреј Мадановић",
   institution: [Електронски факултет у Нишу, Универзитета у Нишу],
   abstract: [
@@ -17,4 +16,4 @@
 #include "chapters/method.typ"
 #include "chapters/conclusion.typ"
 
-#bibliography("references.bib")
+#bibliography("references.bib", style: "ieee-sr.csl")

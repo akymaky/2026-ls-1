@@ -1,13 +1,15 @@
 = Увод <ch:intro>
 
-Begin your report here. Each chapter is a file of its own in the `chapters` folder, and `main.typ`
-puts them in order with `#include`. To add a chapter, create a file there and include it.
+„Много тога што се у нашем друштву сматра нормалним није ни здраво ни природно” @mateMythNormalTrauma2022[стр. 20]. Овај рад разматра како окружења за учење, заснована на уској дефиницији "типичног" студента, систематски стављају у неповољан положај студенте који не комформују неуротипичним одликама. Разлог за то није у томе да су такви студенти дефицитарни, већ у томе што, како је _Blume_ (1998) приметио, "нико не може са сигурношћу рећи који ће се начин 'ожичења' мозга показати као најповољнији у датом моменту" @blume_neurodiversity_1998.
 
-== Background
+Покушаћемо да одговоримо на питање како могу технологије за подрушку учења допринети инклузивнијем окружењу учења, да би се боље ангажовали студенти са потешкоћама држања пажње.
 
-Set the scene, and cite the work you build on @doe2024. Citations and references to labels work
-across chapters: @ch:method describes the approach.
+Поремећај пажње са хиперактивношћу (енг. _ADHD_ - _Attention Deficit Hyperactivity Disorder_) је историски сматран као поремећај код деце, али подаци показују да је присутан код  3-7% одраслих широм света @ginappDysregulatedNotDeficit2023.
 
-== Outline
+== Теоријска основа
+
+Рад се осврће на истраживања у пољу психологије, педагогије, као и технологије.  
+
+== Структура рада
 
 Say what each chapter covers, so a reader knows where to look.
